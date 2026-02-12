@@ -1,0 +1,67 @@
+html { 
+    scroll-behavior: smooth; 
+}
+
+/* SETUP FULL BACKGROUND DI BODY */
+body {
+    background-image: url('https://img.freepik.com/free-vector/gradient-abstract-mountain-background-design_23-2149178796.jpg?semt=ais_user_personalization&w=740&q=80');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed; /* Gambar diam saat scroll */
+    background-repeat: no-repeat;
+}
+
+/* Overlay gelap tipis */
+.body-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    background: rgba(0, 0, 0, 0.6); 
+    z-index: -1;
+}
+
+/* PROTEKSI GAMBAR GLOBAL (Anti Drag & Select) */
+img {
+    -webkit-user-drag: none;
+    -khtml-user-drag: none;
+    -moz-user-drag: none;
+    -o-user-drag: none;
+    user-drag: none;
+    user-select: none;
+}
+
+/* Animasi Floating */
+@keyframes float {
+    0% { transform: translateY(0px) rotate(3deg); }
+    50% { transform: translateY(-15px) rotate(3deg); }
+    100% { transform: translateY(0px) rotate(3deg); }
+}
+.animate-float { animation: float 4s ease-in-out infinite; }
+
+/* Animasi Typing */
+.typing-container {
+    display: inline-block;
+    overflow: hidden;
+    white-space: nowrap;
+    border-right: 3px solid #fff;
+    width: 0;
+    animation: typing 2.5s steps(15, end) forwards, blink-caret 0.75s step-end infinite;
+}
+
+@keyframes typing { from { width: 0; } to { width: 100%; } }
+@keyframes blink-caret { from, to { border-color: transparent; } 50% { border-color: #fff; } }
+
+/* Scroll Reveal */
+.reveal { opacity: 0; transform: translateY(50px); transition: all 0.8s ease-out; }
+.reveal.active { opacity: 1; transform: translateY(0); }
+
+/* Animasi Progress Bar saat muncul */
+@keyframes fillBar {
+    from { width: 0; }
+}
+.progress-fill {
+    animation: fillBar 1.5s ease-out forwards;
+}
+
+.delay-100 { transition-delay: 0.1s; }
+.delay-200 { transition-delay: 0.2s; }
+.delay-300 { transition-delay: 0.3s; }

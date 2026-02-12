@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY Portofolio</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="text-gray-100 font-sans overflow-x-hidden selection:bg-indigo-500 selection:text-white">
+
+    <div class="body-overlay"></div>
+
+    <nav class="fixed w-full z-50 transition-all duration-300 bg-black/30 backdrop-blur-md border-b border-white/10">
+        <div class="max-w-6xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold hover:scale-105 transition transform text-white">Profile saya</a>
+            <div class="hidden md:flex space-x-6 font-medium text-sm text-gray-200">
+                <a href="#home" class="hover:text-white transition">Home</a>
+                <a href="#skills" class="hover:text-white transition">Skills</a>
+                <a href="#projects" class="hover:text-white transition">Project</a>
+                <a href="#certificates" class="hover:text-white transition">Sertifikat</a>
+                <a href="#contact" class="px-4 py-2 bg-indigo-600/90 hover:bg-indigo-600 text-white rounded-lg transition shadow-lg backdrop-blur-sm">Kontak</a>
+            </div>
+        </div>
+    </nav>
+
+    <section id="home" class="min-h-screen flex items-center pt-20 px-4">
+        <div class="max-w-6xl mx-auto flex flex-col-reverse md:flex-row items-center w-full">
+            <div class="md:w-1/2 mt-10 md:mt-0 reveal text-white">
+                <h2 class="text-indigo-300 font-bold tracking-widest uppercase mb-2 text-sm md:text-base">Halo, Saya</h2>
+                
+                <div class="mb-4 h-auto flex items-center w-full overflow-visible">
+                    <h1 class="text-4xl sm:text-5xl md:text-7xl font-extrabold typing-container">Ahmad Zidan</h1>
+                </div>
+
+                <p class="text-base md:text-lg text-gray-200 mb-8 max-w-lg leading-relaxed drop-shadow-md border-l-4 border-indigo-500 pl-4 bg-black/20 p-2 rounded-r-lg backdrop-blur-sm">
+                    Hai, saya mahasiswa dari Universitas Darma Persada, Fakultas Teknik, program studi Teknologi Informasi. Saya memiliki hobi bermain game, menonton film, dan olahraga badminton. Meskipun belum memiliki pengalaman kerja, saya telah mengerjakan beberapa proyek secara mandiri, seperti membuat situs web sederhana, membuat mini project, dan menyelesaikan permasalahan berbasis Java. Saya siap untuk belajar, bekerja dalam tim, dan memberikan kontribusi maksimal dalam program magang IT ini.
+                </p>
+                <div class="flex space-x-4">
+                    <a href="#projects" class="px-6 py-3 bg-indigo-600 hover:bg-indigo-700 text-white rounded-full shadow-lg transition transform hover:-translate-y-1 hover:shadow-indigo-500/50">Lihat Portofolio</a>
+                    <a href="https://github.com/Thezidan25" target="_blank" class="px-6 py-3 border border-white/50 bg-white/10 backdrop-blur-sm text-white rounded-full hover:bg-white hover:text-gray-900 transition flex items-center gap-2"><i class="fab fa-github"></i>GitHub</a>
+                </div>
+            </div>
+            
+            <div class="md:w-1/2 flex justify-center reveal delay-200">
+                <div class="relative w-64 h-64 md:w-80 md:h-80 group">
+                    <div class="absolute inset-0 bg-indigo-500 rounded-2xl rotate-6 blur-xl opacity-40 group-hover:opacity-60 transition duration-500"></div>
+                    <div class="w-full h-full bg-white/10 backdrop-blur-sm rounded-2xl rotate-3 relative overflow-hidden shadow-2xl animate-float border-2 border-white/50">
+                        <img src="img/foto2.jpg" alt="Ahmad Zidan" draggable="false" class="-rotate-3 object-cover w-full h-full hover:scale-110 transition duration-700 pointer-events-none select-none">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="py-20 relative">
+        <div class="max-w-5xl mx-auto px-4">
+            <div class="text-center mb-12 reveal">
+                <h2 class="text-3xl font-bold mb-4 text-white drop-shadow-lg">Skills</h2>
+                <div class="h-1 w-20 bg-indigo-500 mx-auto rounded-full"></div>
+            </div>
+
+            <div class="grid md:grid-cols-2 gap-8 reveal">
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-5 border border-white/10 shadow-lg hover:bg-white/15 transition">
+                    <div class="flex justify-between items-end mb-2">
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-html5 text-3xl text-orange-500"></i>
+                            <span class="font-bold text-lg">HTML & CSS</span>
+                        </div>
+                        <span class="font-bold text-orange-400">80%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2.5">
+                        <div class="bg-gradient-to-r from-orange-400 to-orange-600 h-2.5 rounded-full progress-fill" style="width: 80%"></div>
+                    </div>
+                </div>
+                
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-5 border border-white/10 shadow-lg hover:bg-white/15 transition">
+                    <div class="flex justify-between items-end mb-2">
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-php text-3xl text-indigo-400"></i>
+                            <span class="font-bold text-lg">PHP (Native/Framework)</span>
+                        </div>
+                        <span class="font-bold text-indigo-400">75%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2.5">
+                        <div class="bg-gradient-to-r from-indigo-400 to-indigo-600 h-2.5 rounded-full progress-fill" style="width: 75%"></div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-5 border border-white/10 shadow-lg hover:bg-white/15 transition">
+                    <div class="flex justify-between items-end mb-2">
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-java text-3xl text-red-500"></i>
+                            <span class="font-bold text-lg">Java</span>
+                        </div>
+                        <span class="font-bold text-red-400">60%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2.5">
+                        <div class="bg-gradient-to-r from-red-400 to-red-600 h-2.5 rounded-full progress-fill" style="width: 60%"></div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-5 border border-white/10 shadow-lg hover:bg-white/15 transition">
+                    <div class="flex justify-between items-end mb-2">
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-python text-3xl text-yellow-400"></i>
+                            <span class="font-bold text-lg">Python</span>
+                        </div>
+                        <span class="font-bold text-yellow-400">65%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2.5">
+                        <div class="bg-gradient-to-r from-yellow-400 to-yellow-600 h-2.5 rounded-full progress-fill" style="width: 65%"></div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-5 border border-white/10 shadow-lg hover:bg-white/15 transition">
+                    <div class="flex justify-between items-end mb-2">
+                        <div class="flex items-center gap-3">
+                            <i class="fab fa-laravel text-3xl text-red-600"></i>
+                            <span class="font-bold text-lg">Laravel Framework</span>
+                        </div>
+                        <span class="font-bold text-red-500">80%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2.5">
+                        <div class="bg-gradient-to-r from-red-500 to-red-700 h-2.5 rounded-full progress-fill" style="width: 80%"></div>
+                    </div>
+                </div>
+
+                <div class="bg-white/10 backdrop-blur-md rounded-xl p-5 border border-white/10 shadow-lg hover:bg-white/15 transition">
+                    <div class="flex justify-between items-end mb-2">
+                        <div class="flex items-center gap-3">
+                            <i class="fas fa-code text-3xl text-blue-400"></i>
+                            <span class="font-bold text-lg">Dart / Flutter</span>
+                        </div>
+                        <span class="font-bold text-blue-400">70%</span>
+                    </div>
+                    <div class="w-full bg-gray-700 rounded-full h-2.5">
+                        <div class="bg-gradient-to-r from-blue-400 to-blue-600 h-2.5 rounded-full progress-fill" style="width: 70%"></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="py-24 relative">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white drop-shadow-lg">Project</h2>
+                <p class="text-gray-300">Ini adalah beberapa project yang pernah saya buat.</p>
+            </div>
+            
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="group reveal delay-100 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl hover:bg-white/20 transition duration-300 flex flex-col">
+                    <div class="h-48 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+                        <img src="img/danzpedia.png" alt="Danzpedia" draggable="false" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500 pointer-events-none select-none">
+                    </div>
+                    <div class="p-6 text-white flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-indigo-300 uppercase tracking-wider bg-indigo-900/50 px-2 py-1 rounded w-max">Mobile App</span>
+                        <h3 class="text-xl font-bold mt-3 mb-2 group-hover:text-indigo-300 transition">Danzpedia </h3>
+                        <p class="text-gray-300 text-sm mb-6">Aplikasi panduan Mobile Legends menampilkan Hero Favorit, artikel, dan tips bermain yang dibuat menggunakan Dart/Flutter.</p>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Thezidan25" target="_blank" class="inline-flex items-center w-full justify-center px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition duration-300 font-medium shadow-md">
+                                Lihat Project <i class="fab fa-github ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group reveal delay-200 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl hover:bg-white/20 transition duration-300 flex flex-col">
+                    <div class="h-48 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+                        <img src="img/toko.png" alt="Sistem Toko" draggable="false" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500 pointer-events-none select-none">
+                    </div>
+                    <div class="p-6 text-white flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-indigo-300 uppercase tracking-wider bg-indigo-900/50 px-2 py-1 rounded w-max">Web App</span>
+                        <h3 class="text-xl font-bold mt-3 mb-2 group-hover:text-indigo-300 transition">Sistem Pembelian Toko</h3>
+                        <p class="text-gray-300 text-sm mb-6">Website manajemen stok dan kasir toko menggunakan: css, php.</p>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Thezidan25" target="_blank" class="inline-flex items-center w-full justify-center px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition duration-300 font-medium shadow-md">
+                                Lihat Project <i class="fab fa-github ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group reveal delay-300 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl hover:bg-white/20 transition duration-300 flex flex-col">
+                    <div class="h-48 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+                        <img src="img/buku.png" alt="Book Shop" draggable="false" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500 pointer-events-none select-none">
+                    </div>
+                    <div class="p-6 text-white flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-indigo-300 uppercase tracking-wider bg-indigo-900/50 px-2 py-1 rounded w-max">Web App</span>
+                        <h3 class="text-xl font-bold mt-3 mb-2 group-hover:text-indigo-300 transition">Book Shop</h3>
+                        <p class="text-gray-300 text-sm mb-6">Platform untuk jual beli buku menggunakan framework laravel.</p>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Thezidan25" target="_blank" class="inline-flex items-center w-full justify-center px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition duration-300 font-medium shadow-md">
+                                Lihat Project <i class="fab fa-github ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                 <div class="group reveal delay-100 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl hover:bg-white/20 transition duration-300 flex flex-col">
+                    <div class="h-48 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+                        <img src="img/java.png" alt="Java Project" draggable="false" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500 pointer-events-none select-none">
+                    </div>
+                    <div class="p-6 text-white flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-indigo-300 uppercase tracking-wider bg-indigo-900/50 px-2 py-1 rounded w-max">Java</span>
+                        <h3 class="text-xl font-bold mt-3 mb-2 group-hover:text-indigo-300 transition">Sistem Kepegawaian</h3>
+                        <p class="text-gray-300 text-sm mb-6">Aplikasi Java untuk manajemen data pegawai, hitung Bonus/THR, dan CRUD data.</p>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Thezidan25" target="_blank" class="inline-flex items-center w-full justify-center px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition duration-300 font-medium shadow-md">
+                                Lihat Project <i class="fab fa-github ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="group reveal delay-200 bg-white/10 backdrop-blur-md border border-white/20 rounded-2xl overflow-hidden shadow-xl hover:shadow-2xl hover:bg-white/20 transition duration-300 flex flex-col">
+                    <div class="h-48 overflow-hidden relative shrink-0">
+                        <div class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent z-10"></div>
+                        <img src="img/nilai mahasiswa.png" alt="Sistem Nilai" draggable="false" class="w-full h-full object-cover transform group-hover:scale-110 transition duration-500 pointer-events-none select-none">
+                    </div>
+                    <div class="p-6 text-white flex flex-col flex-grow">
+                        <span class="text-xs font-bold text-indigo-300 uppercase tracking-wider bg-indigo-900/50 px-2 py-1 rounded w-max">Python</span>
+                        <h3 class="text-xl font-bold mt-3 mb-2 group-hover:text-indigo-300 transition">Sistem Nilai Mahasiswa</h3>
+                        <p class="text-gray-300 text-sm mb-6">Dibangun dengan Python, CSS, HTML. Fitur: Input nilai, hitung rata-rata, dan grading otomatis.</p>
+                        <div class="mt-auto">
+                            <a href="https://github.com/Thezidan25" target="_blank" class="inline-flex items-center w-full justify-center px-4 py-2 bg-indigo-600 hover:bg-indigo-500 text-white rounded-lg transition duration-300 font-medium shadow-md">
+                                Lihat Project <i class="fab fa-github ml-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="certificates" class="py-20 relative">
+        <div class="max-w-6xl mx-auto px-4">
+            <div class="text-center mb-16 reveal">
+                <h2 class="text-3xl md:text-4xl font-bold mb-4 text-white drop-shadow-lg">Sertifikat</h2>
+                <p class="text-gray-300">Ini adalah sertifikat yang pernah saya ikuti.</p>
+            </div>
+
+            <div class="columns-1 md:columns-2 lg:columns-3 gap-6 space-y-6 reveal px-2">
+                
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif.jpeg" alt="Sertifikat 1" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif2.png" alt="Sertifikat 2" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif3.png" alt="Sertifikat 3" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif4.png" alt="Sertifikat 4" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif5.png" alt="Sertifikat 5" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif6.png" alt="Sertifikat 6" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif7.png" alt="Sertifikat 7" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+                <div class="break-inside-avoid bg-white/10 backdrop-blur-sm p-3 rounded-xl border border-white/20 hover:bg-white/20 transition duration-300 transform hover:-translate-y-2 cursor-pointer shadow-lg">
+                    <img src="img/sertif8.png" alt="Sertifikat 7" draggable="false" class="w-full h-auto rounded-lg shadow-md pointer-events-none select-none">
+                </div>
+
+
+            </div>
+        </div>
+    </section>
+<footer id="contact" class="bg-black/50 backdrop-blur-xl text-white py-16 border-t border-white/10">
+        <div class="max-w-4xl mx-auto px-4 text-center reveal">
+            <h2 class="text-3xl font-bold mb-6">Hubungi Saya</h2>
+            <div class="flex justify-center space-x-8 mb-12">
+                <a href="https://github.com/Thezidan25" target="_blank" class="group relative p-4 bg-white/10 rounded-full hover:bg-white hover:text-gray-900 transition duration-300 border border-white/20">
+                    <i class="fab fa-github text-2xl"></i>
+                </a>
+                
+                <a href="https://www.linkedin.com/in/ahmad-zidan-ba7781380?trk=wvmp&originalSubdomain=id" target="_blank" class="group relative p-4 bg-white/10 rounded-full hover:bg-blue-600 transition duration-300 border border-white/20">
+                    <i class="fab fa-linkedin-in text-2xl"></i>
+                </a>
+                
+                <a href="mailto:thezidans25@gmail.com?subject=Halo%20Ahmad%20Zidan%20-%20Tawaran%20Kerjasama" class="group relative p-4 bg-white/10 rounded-full hover:bg-red-600 transition duration-300 border border-white/20">
+                    <i class="fas fa-envelope text-2xl"></i>
+                </a>
+    </footer>
+    <script src="js/script.js"></script>
+</body>
+</html>
